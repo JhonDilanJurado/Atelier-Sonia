@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="utf-8">
+    <link rel="stylesheet" href="css/diseño.css">
+    <script src="js/añadir.js" defer></script>
+    <title>Contáctame</title>
+    <style>
+        /* Estilo de acordeones en contactos */
+        .acordeon {
+            background-color: #222;
+            color: white;
+            cursor: pointer;
+            padding: 15px 20px;
+            width: 100%;
+            border: none;
+            text-align: left;
+            outline: none;
+            font-size: 1.2rem;
+            transition: background-color 0.3s ease;
+            margin-bottom: 8px;
+            border-radius: 8px;
+        }
+        .acordeon:hover {
+            background-color: #444;
+        }
+        .panel {
+            padding: 15px 20px;
+            background-color: #f5f5f5;
+            color: #333;
+            display: none;
+            overflow: hidden;
+            border-radius: 0 0 8px 8px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+            margin-bottom: 20px;
+            line-height: 1.5;
+        }
+        .activo + .panel {
+            display: block;
+        }
+        ul {
+            margin-top: 10px;
+        }
+        ul li {
+            margin-bottom: 5px;
+        }
+        section {
+            max-width: 700px;
+            margin: auto;
+            padding: 40px 20px;
+            font-family: Arial, sans-serif;
+        }
+        h1 {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <a href="index.html" id="logo"><img src="Imagenes/Logo.png" alt="no carga la webada"></a>
+        <div class="enlaces">
+            <ul>
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="sobremi.html">Sobre Mí</a></li>
+                <li><a href="contactos.html">Contáctame</a></li>
+            </ul>
+        </div>
+    </header>
+
+    <section>
+        <h1>Contáctame</h1>
+
+        <button class="acordeon">📱 Teléfono / WhatsApp (Colombia)</button>
+        <div class="panel">
+            <ul>
+                <li>WhatsApp Business: +57 310 555 2244</li>
+                <li><small>(Disponible: Lunes a Viernes de 9:00 a.m. a 6:00 p.m.)</small></li>
+            </ul>
+        </div>
+
+        <button class="acordeon">📧 Correos electrónicos</button>
+        <div class="panel">
+            <ul>
+                <li>Correo profesional (consultas y ventas): <a href="mailto:hola@ateliersonia.co">hola@ateliersonia.co</a></li>
+                <li>Atención al cliente: <a href="mailto:contacto@ateliersonia.co">contacto@ateliersonia.co</a></li>
+                <li>Correo personal (colaboraciones y prensa): <a href="mailto:sonia.sarria.personal@gmail.com">sonia.sarria.personal@gmail.com</a></li>
+            </ul>
+        </div>
+
+        <button class="acordeon">📍 Dirección física (showroom / boutique)</button>
+        <div class="panel">
+            <p>
+                Atelier Sonia<br>
+                Calle 10 #45-78, Barrio El Poblado, Medellín, Colombia<br>
+                (entre Parque Lleras y Vía Primavera)
+            </p>
+        </div>
+
+        <button class="acordeon">🌐 Sitio web y redes sociales</button>
+        <div class="panel">
+            <ul>
+                <li>Web oficial: <a href="https://www.ateliersonia.co" target="_blank">www.ateliersonia.co</a></li>
+                <li>Online: <a href="https://shop.ateliersonia.co" target="_blank">shop.ateliersonia.co</a></li>
+                <li>Instagram: <a href="https://instagram.com/ateliersonia" target="_blank">@ateliersonia</a></li>
+                <li>Facebook: <a href="https://facebook.com/ateliersonia" target="_blank">facebook.com/ateliersonia</a></li>
+                <li>Pinterest: <a href="https://pinterest.com/ateliersonia" target="_blank">pinterest.com/ateliersonia</a></li>
+            </ul>
+        </div>
+
+        <button class="acordeon">🕒 Horario de atención</button>
+        <div class="panel">
+            <ul>
+                <li>Lunes a Viernes: 10:00 a.m. – 7:00 p.m.</li>
+                <li>Sábados: 10:00 a.m. – 3:00 p.m.</li>
+                <li>Domingos: Cerrado (atención solo con cita previa)</li>
+            </ul>
+        </div>
+    </section>
+
+    <section>
+        <!-- FORMULARIO DE CONTACTO -->
+        <h2>Envíanos un mensaje</h2>
+        <form id="contact-form" action="#" method="post" class="form-contacto">
+            <label for="nombre">Nombre:</label><br>
+            <input type="text" id="nombre" name="nombre" required placeholder="Tu nombre" class="input-contacto">
+
+            <label for="correo">Correo electrónico:</label><br>
+            <input type="email" id="correo" name="correo" required placeholder="ejemplo@correo.com" class="input-contacto">
+
+            <label for="contrasena">Contraseña:</label><br>
+            <input type="password" id="contrasena" name="contrasena" required placeholder="********" class="input-contacto">
+
+            <label for="comentario">Comentario:</label><br>
+            <textarea id="comentario" name="comentario" rows="5" required placeholder="Escribe tu mensaje aquí..." class="textarea-contacto"></textarea>
+
+            <button type="submit" class="btn-enviar">Enviar</button>
+        </form>
+    </section>
+
+    <footer><p>© 2025 Atelier Sonia – Todos los derechos reservados</p></footer>
+</body>
+</html>

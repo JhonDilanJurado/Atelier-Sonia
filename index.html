@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="utf-8">
+    <link rel="stylesheet" href="css/diseño.css">
+    <script src="js/añadir.js" defer></script>
+    <title>Principal</title>
+</head>
+<body>
+    <header>
+        <a href="index.html"><img src="Imagenes/Logo.png" alt="no carga la webada"></a>
+        <div class="enlaces">
+            <ul>
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="sobremi.html">Sobre Mí</a></li>
+                <li><a href="contactos.html">Contáctame</a></li>
+            </ul>
+        </div>
+    </header>
+
+    <section>
+        <h1 class="titulo">Bienvenidos a Atelier Sonia</h1>
+        <h4>Moda consciente, diseño auténtico y calidad hecha en Medellín</h4>
+        <p>En Atelier Sonia celebramos la diversidad de estilos y cuerpos con colecciones cuidadosamente diseñadas para mujeres que buscan elegancia, comodidad y originalidad en cada prenda.</p>
+
+        <br>
+        <h2>Nuestras colecciones</h2>
+
+        <!-- Casual Chic -->
+        <div class="coleccion">
+            <div class="cabecera" onclick="toggleInfo('casual')">
+                <h3>Casual Chic</h3>
+                <img src="Imagenes/Casual_chic.jpg" alt="Casual Chic" class="imagen-hover">
+            </div>
+            <div id="casual" class="contenido-coleccion oculto">
+                <p>Ropa versátil para el día a día, perfecta para mujeres activas que desean comodidad sin perder estilo.</p>
+                <ul>
+                    <li>Blusas ligeras en algodón orgánico</li>
+                    <li>Pantalones palazzo y jeans con corte personalizado</li>
+                    <li>Vestidos midi frescos y fluidos</li>
+                </ul>
+                <p><b>Precios:</b> desde $120.000 COP hasta $250.000 COP</p>
+            </div>
+        </div>
+
+        <!-- Oficina & Elegancia -->
+        <div class="coleccion">
+            <div class="cabecera" onclick="toggleInfo('oficina')">
+                <h3>Oficina & Elegancia</h3>
+                <img src="Imagenes/Oficina_y_Elegancia.jpg" alt="Oficina y Elegancia" class="imagen-hover">
+            </div>
+            <div id="oficina" class="contenido-coleccion oculto">
+                <p>Prendas formales con un toque moderno para potenciar tu imagen profesional.</p>
+                <ul>
+                    <li>Blazers estructurados y blusas de seda</li>
+                    <li>Faldas lápiz y pantalones de corte recto</li>
+                    <li>Vestidos sastre y monos elegantes</li>
+                </ul>
+                <p><b>Precios:</b> desde $180.000 COP hasta $350.000 COP</p>
+            </div>
+        </div>
+
+        <!-- Eventos & Noches Especiales -->
+        <div class="coleccion">
+            <div class="cabecera" onclick="toggleInfo('eventos')">
+                <h3>Eventos & Noches Especiales</h3>
+                <img src="Imagenes/Eventos_y_Noches_Especiales.jpg" alt="Eventos y Noches Especiales" class="imagen-hover">
+            </div>
+            <div id="eventos" class="contenido-coleccion oculto">
+                <p>Diseños únicos para ocasiones que merecen brillar, elaborados con telas premium y detalles exclusivos.</p>
+                <ul>
+                    <li>Vestidos largos y cortos con detalles bordados</li>
+                    <li>Chaquetas con texturas y accesorios complementarios</li>
+                    <li>Faldas y tops sofisticados</li>
+                </ul>
+                <p><b>Precios:</b> desde $280.000 COP hasta $500.000 COP</p>
+            </div>
+        </div>
+
+        <br>
+
+        <h2>Tallas disponibles</h2>
+        <p>Ofrecemos un rango amplio para que todas las mujeres encuentren su fit ideal:
+        Desde talla XS hasta talla XL.
+        Además, hacemos ajustes personalizados para que cada prenda se adapte perfectamente a ti.</p>
+
+        <br>
+
+        <h2>Promociones y descuentos especiales</h2>
+
+        <ul>
+            <li>10% de descuento en tu primera compra, solo por suscribirte a nuestro boletín.</li>
+            <li>Compra 2 prendas y obtén un 15% de descuento en la segunda.</li>
+            <li>Descuentos especiales en fechas festivas y eventos exclusivos para nuestras clientas fieles.</li>
+        </ul>
+
+        <h1>Vive la experiencia Atelier Sonia</h1>
+        <p>Moda hecha con pasión, para mujeres que desean vestir su autenticidad cada día.</p>
+        <p>¡Te esperamos!</p>
+    </section>
+
+    <footer>
+        <p>© 2025 Atelier Sonia – Todos los derechos reservados</p>
+    </footer>
+</body>
+</html>
